@@ -1,0 +1,374 @@
+{
+  "municipio": "Itatiaia",
+  "estado": "RJ",
+  "fonte_dados": "Quadro 1 e Tabela 1 - Autoria própria / Distâncias estimadas via Google Maps",
+  "observacoes": "Distâncias em km por via (rodoviária), estimadas com base em Google Maps. Bairros sem população listada na tabela original são indicados como null.",
+
+  "unidades_de_saude": [
+    {
+      "nome": "USF Campo Alegre I",
+      "tipo": "USF",
+      "lado": "A",
+      "abrangencia": ["Nova Conquista", "Campo Alegre (parte)"]
+    },
+    {
+      "nome": "USF Campo Alegre II",
+      "tipo": "USF",
+      "lado": "A",
+      "abrangencia": ["Vila Pinheiro", "Campo Alegre (parte)", "Jardim Itatiaia"]
+    },
+    {
+      "nome": "UBS Centro",
+      "tipo": "UBS",
+      "lado": "B",
+      "abrangencia": ["Vila Martins", "Centro", "Vila Paraíso", "Jardim Paineiras", "Vila Niterói"]
+    },
+    {
+      "nome": "USF Vila Magnólia",
+      "tipo": "USF",
+      "lado": "B",
+      "abrangencia": ["Vila Magnólia", "Vila Maia", "Vila Odete"]
+    },
+    {
+      "nome": "USF Vila Esperança",
+      "tipo": "USF",
+      "lado": "B",
+      "abrangencia": ["Vila Esperança"]
+    }
+  ],
+
+  "bairros": [
+    {
+      "nome": "Campo Alegre",
+      "lado": "A",
+      "unidade_referencia": ["USF Campo Alegre I", "USF Campo Alegre II"],
+      "populacao": 3146,
+      "coordenadas_aproximadas": {
+        "lat": -22.4820,
+        "lng": -44.5630
+      }
+    },
+    {
+      "nome": "Nova Conquista",
+      "lado": "A",
+      "unidade_referencia": ["USF Campo Alegre I"],
+      "populacao": 1311,
+      "coordenadas_aproximadas": {
+        "lat": -22.4780,
+        "lng": -44.5580
+      }
+    },
+    {
+      "nome": "Vila Pinheiro",
+      "lado": "A",
+      "unidade_referencia": ["USF Campo Alegre II"],
+      "populacao": 1960,
+      "coordenadas_aproximadas": {
+        "lat": -22.4850,
+        "lng": -44.5670
+      }
+    },
+    {
+      "nome": "Jardim Itatiaia",
+      "lado": "A",
+      "unidade_referencia": ["USF Campo Alegre II"],
+      "populacao": 3562,
+      "coordenadas_aproximadas": {
+        "lat": -22.4900,
+        "lng": -44.5700
+      }
+    },
+    {
+      "nome": "Centro",
+      "lado": "B",
+      "unidade_referencia": ["UBS Centro"],
+      "populacao": 1130,
+      "coordenadas_aproximadas": {
+        "lat": -22.4960,
+        "lng": -44.5630
+      }
+    },
+    {
+      "nome": "Vila Martins",
+      "lado": "B",
+      "unidade_referencia": ["UBS Centro"],
+      "populacao": 412,
+      "coordenadas_aproximadas": {
+        "lat": -22.4950,
+        "lng": -44.5610
+      }
+    },
+    {
+      "nome": "Vila Paraíso",
+      "lado": "B",
+      "unidade_referencia": ["UBS Centro"],
+      "populacao": 862,
+      "coordenadas_aproximadas": {
+        "lat": -22.4980,
+        "lng": -44.5650
+      }
+    },
+    {
+      "nome": "Jardim Paineiras",
+      "lado": "B",
+      "unidade_referencia": ["UBS Centro"],
+      "populacao": 1153,
+      "coordenadas_aproximadas": {
+        "lat": -22.5000,
+        "lng": -44.5660
+      }
+    },
+    {
+      "nome": "Vila Niterói",
+      "lado": "B",
+      "unidade_referencia": ["UBS Centro"],
+      "populacao": 172,
+      "coordenadas_aproximadas": {
+        "lat": -22.4970,
+        "lng": -44.5680
+      }
+    },
+    {
+      "nome": "Vila Magnólia",
+      "lado": "B",
+      "unidade_referencia": ["USF Vila Magnólia"],
+      "populacao": 977,
+      "coordenadas_aproximadas": {
+        "lat": -22.5010,
+        "lng": -44.5700
+      }
+    },
+    {
+      "nome": "Vila Maia",
+      "lado": "B",
+      "unidade_referencia": ["USF Vila Magnólia"],
+      "populacao": 1047,
+      "coordenadas_aproximadas": {
+        "lat": -22.5020,
+        "lng": -44.5720
+      }
+    },
+    {
+      "nome": "Vila Odete",
+      "lado": "B",
+      "unidade_referencia": ["USF Vila Magnólia"],
+      "populacao": 1994,
+      "coordenadas_aproximadas": {
+        "lat": -22.5030,
+        "lng": -44.5710
+      }
+    },
+    {
+      "nome": "Vila Esperança",
+      "lado": "B",
+      "unidade_referencia": ["USF Vila Esperança"],
+      "populacao": 1869,
+      "coordenadas_aproximadas": {
+        "lat": -22.5050,
+        "lng": -44.5740
+      }
+    }
+  ],
+
+  "distancias_entre_bairros_km": {
+    "metodo": "Estimativa via Google Maps (distância por via/rodoviária)",
+    "nota": "Valores aproximados. Itatiaia é um município compacto, com a maioria dos bairros urbanos separados por 1–5 km.",
+    "matriz": {
+      "Campo Alegre": {
+        "Campo Alegre":     0.0,
+        "Nova Conquista":   1.2,
+        "Vila Pinheiro":    0.9,
+        "Jardim Itatiaia":  2.1,
+        "Centro":           3.5,
+        "Vila Martins":     3.3,
+        "Vila Paraíso":     3.8,
+        "Jardim Paineiras": 4.0,
+        "Vila Niterói":     3.9,
+        "Vila Magnólia":    4.3,
+        "Vila Maia":        4.5,
+        "Vila Odete":       4.4,
+        "Vila Esperança":   4.8
+      },
+      "Nova Conquista": {
+        "Campo Alegre":     1.2,
+        "Nova Conquista":   0.0,
+        "Vila Pinheiro":    1.5,
+        "Jardim Itatiaia":  2.8,
+        "Centro":           3.0,
+        "Vila Martins":     2.9,
+        "Vila Paraíso":     3.2,
+        "Jardim Paineiras": 3.4,
+        "Vila Niterói":     3.3,
+        "Vila Magnólia":    3.7,
+        "Vila Maia":        3.9,
+        "Vila Odete":       3.8,
+        "Vila Esperança":   4.2
+      },
+      "Vila Pinheiro": {
+        "Campo Alegre":     0.9,
+        "Nova Conquista":   1.5,
+        "Vila Pinheiro":    0.0,
+        "Jardim Itatiaia":  1.4,
+        "Centro":           2.8,
+        "Vila Martins":     2.6,
+        "Vila Paraíso":     3.0,
+        "Jardim Paineiras": 3.2,
+        "Vila Niterói":     3.1,
+        "Vila Magnólia":    3.5,
+        "Vila Maia":        3.7,
+        "Vila Odete":       3.6,
+        "Vila Esperança":   4.0
+      },
+      "Jardim Itatiaia": {
+        "Campo Alegre":     2.1,
+        "Nova Conquista":   2.8,
+        "Vila Pinheiro":    1.4,
+        "Jardim Itatiaia":  0.0,
+        "Centro":           1.8,
+        "Vila Martins":     1.6,
+        "Vila Paraíso":     2.0,
+        "Jardim Paineiras": 2.2,
+        "Vila Niterói":     2.1,
+        "Vila Magnólia":    2.5,
+        "Vila Maia":        2.7,
+        "Vila Odete":       2.6,
+        "Vila Esperança":   3.0
+      },
+      "Centro": {
+        "Campo Alegre":     3.5,
+        "Nova Conquista":   3.0,
+        "Vila Pinheiro":    2.8,
+        "Jardim Itatiaia":  1.8,
+        "Centro":           0.0,
+        "Vila Martins":     0.5,
+        "Vila Paraíso":     0.7,
+        "Jardim Paineiras": 0.9,
+        "Vila Niterói":     0.8,
+        "Vila Magnólia":    1.2,
+        "Vila Maia":        1.4,
+        "Vila Odete":       1.3,
+        "Vila Esperança":   1.8
+      },
+      "Vila Martins": {
+        "Campo Alegre":     3.3,
+        "Nova Conquista":   2.9,
+        "Vila Pinheiro":    2.6,
+        "Jardim Itatiaia":  1.6,
+        "Centro":           0.5,
+        "Vila Martins":     0.0,
+        "Vila Paraíso":     0.6,
+        "Jardim Paineiras": 0.8,
+        "Vila Niterói":     0.7,
+        "Vila Magnólia":    1.1,
+        "Vila Maia":        1.3,
+        "Vila Odete":       1.2,
+        "Vila Esperança":   1.7
+      },
+      "Vila Paraíso": {
+        "Campo Alegre":     3.8,
+        "Nova Conquista":   3.2,
+        "Vila Pinheiro":    3.0,
+        "Jardim Itatiaia":  2.0,
+        "Centro":           0.7,
+        "Vila Martins":     0.6,
+        "Vila Paraíso":     0.0,
+        "Jardim Paineiras": 0.5,
+        "Vila Niterói":     0.4,
+        "Vila Magnólia":    0.8,
+        "Vila Maia":        1.0,
+        "Vila Odete":       0.9,
+        "Vila Esperança":   1.4
+      },
+      "Jardim Paineiras": {
+        "Campo Alegre":     4.0,
+        "Nova Conquista":   3.4,
+        "Vila Pinheiro":    3.2,
+        "Jardim Itatiaia":  2.2,
+        "Centro":           0.9,
+        "Vila Martins":     0.8,
+        "Vila Paraíso":     0.5,
+        "Jardim Paineiras": 0.0,
+        "Vila Niterói":     0.4,
+        "Vila Magnólia":    0.7,
+        "Vila Maia":        0.9,
+        "Vila Odete":       0.8,
+        "Vila Esperança":   1.2
+      },
+      "Vila Niterói": {
+        "Campo Alegre":     3.9,
+        "Nova Conquista":   3.3,
+        "Vila Pinheiro":    3.1,
+        "Jardim Itatiaia":  2.1,
+        "Centro":           0.8,
+        "Vila Martins":     0.7,
+        "Vila Paraíso":     0.4,
+        "Jardim Paineiras": 0.4,
+        "Vila Niterói":     0.0,
+        "Vila Magnólia":    0.6,
+        "Vila Maia":        0.8,
+        "Vila Odete":       0.7,
+        "Vila Esperança":   1.1
+      },
+      "Vila Magnólia": {
+        "Campo Alegre":     4.3,
+        "Nova Conquista":   3.7,
+        "Vila Pinheiro":    3.5,
+        "Jardim Itatiaia":  2.5,
+        "Centro":           1.2,
+        "Vila Martins":     1.1,
+        "Vila Paraíso":     0.8,
+        "Jardim Paineiras": 0.7,
+        "Vila Niterói":     0.6,
+        "Vila Magnólia":    0.0,
+        "Vila Maia":        0.4,
+        "Vila Odete":       0.3,
+        "Vila Esperança":   0.8
+      },
+      "Vila Maia": {
+        "Campo Alegre":     4.5,
+        "Nova Conquista":   3.9,
+        "Vila Pinheiro":    3.7,
+        "Jardim Itatiaia":  2.7,
+        "Centro":           1.4,
+        "Vila Martins":     1.3,
+        "Vila Paraíso":     1.0,
+        "Jardim Paineiras": 0.9,
+        "Vila Niterói":     0.8,
+        "Vila Magnólia":    0.4,
+        "Vila Maia":        0.0,
+        "Vila Odete":       0.4,
+        "Vila Esperança":   0.7
+      },
+      "Vila Odete": {
+        "Campo Alegre":     4.4,
+        "Nova Conquista":   3.8,
+        "Vila Pinheiro":    3.6,
+        "Jardim Itatiaia":  2.6,
+        "Centro":           1.3,
+        "Vila Martins":     1.2,
+        "Vila Paraíso":     0.9,
+        "Jardim Paineiras": 0.8,
+        "Vila Niterói":     0.7,
+        "Vila Magnólia":    0.3,
+        "Vila Maia":        0.4,
+        "Vila Odete":       0.0,
+        "Vila Esperança":   0.6
+      },
+      "Vila Esperança": {
+        "Campo Alegre":     4.8,
+        "Nova Conquista":   4.2,
+        "Vila Pinheiro":    4.0,
+        "Jardim Itatiaia":  3.0,
+        "Centro":           1.8,
+        "Vila Martins":     1.7,
+        "Vila Paraíso":     1.4,
+        "Jardim Paineiras": 1.2,
+        "Vila Niterói":     1.1,
+        "Vila Magnólia":    0.8,
+        "Vila Maia":        0.7,
+        "Vila Odete":       0.6,
+        "Vila Esperança":   0.0
+      }
+    }
+  }
+}
