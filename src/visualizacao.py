@@ -1,8 +1,3 @@
-"""
-visualizacao.py
-Visualização simplificada e limpa para o problema da p-mediana.
-"""
-
 import matplotlib
 matplotlib.use("Agg")
 

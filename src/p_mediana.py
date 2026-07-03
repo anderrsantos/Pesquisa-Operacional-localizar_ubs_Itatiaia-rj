@@ -1,6 +1,4 @@
 """
-p_mediana.py
-------------
 Classe PMediana: encapsula a formulação e resolução do modelo p-mediana
 via Gurobi, conforme Daskin & Maass (2015).
 

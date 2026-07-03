@@ -1,12 +1,3 @@
-"""
-main.py
--------
-Trabalho Final – Otimização Combinatória
-Problema: Localização de UBS via modelo p-mediana
-Artigo : "Utilização do Modelo P-Mediana para Localizar Unidades Básicas
-          de Saúde do Município de Itatiaia/RJ" (ENEGEP 2017)
-"""
-
 import json
 import os
 import sys
@@ -229,9 +220,7 @@ def main():
         )
         print(f"\n  → Nova(s) UBS no cenário {cenario}: {novas}")
 
-    # ================================================================
     # RESUMO COMPARATIVO
-    # ================================================================
     secao("RESUMO COMPARATIVO COM O ARTIGO")
     print(f"\n  {'CENÁRIO':<35} {'Zmín Artigo':>14} {'Zmín Obtido':>14} {'Δ%':>7}")
     print(f"  {'-'*35} {'-'*14} {'-'*14} {'-'*7}")
